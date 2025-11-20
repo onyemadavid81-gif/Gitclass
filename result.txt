@@ -1,0 +1,17 @@
+
+Below are the information that was submitted on the website
+Firstname: David
+Lastname: Onyema
+Gender: male
+Date of birth: 2025-11-18
+State of origin: lagos
+Qualification: fsclc
+Class of degree: second_class_upper
+Below are the information that was submitted on the website
+Firstname: David
+Lastname: Onyema
+Gender: Female
+Date of birth: 2025-11-18
+State of origin: lagos
+Qualification: others
+Class of degree: first_class
