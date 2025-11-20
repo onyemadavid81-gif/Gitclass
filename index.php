@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<h1 class="container">REGISTRATION FORM</h1> 
+
 <div class="container">
   <div class="row">
      <div class="col-md-6">
